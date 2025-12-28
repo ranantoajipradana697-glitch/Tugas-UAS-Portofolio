@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio | Rananto Aji Pradana</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav class="navbar">
+    <h1 class="logo">MyPortofolio</h1>
+    <ul class="nav-menu">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#profile">Profile</a></li>
+      <li><a href="#projek">Projek</a></li>
+      <li><a href="#media">Media</a></li>
+      <li><a href="#informasi">Informasi</a></li>
+      <li><a href="#kontak">Kontak</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section id="home" class="hero">
+  <h2>Halo, Saya Rananto</h2>
+  <p>Web Developer | Mahasiswa</p>
+  <button onclick="scrollToSection('kontak')">Hubungi Saya</button>
+</section>
+
+<section id="profile">
+  <div class="profile-container">
+    <h2 class="section-title">Tentang Saya</h2>
+
+    <img src="1.jpeg" alt="Foto Profil Rananto Aji Pradana">
+
+    <p class="profile-text">
+      Saya adalah <strong>mahasiswa dan web developer pemula</strong>
+      yang tertarik pada pengembangan website modern dan desain UI/UX.
+      Saya senang menciptakan tampilan web yang bersih, responsif,
+      dan mudah digunakan.
+    </p>
+  </div>
+</section>
+
+<section id="projek">
+  <h2 class="section-title">Projek</h2>
+
+  <div class="projek-container">
+    <div class="projek-card">
+      <div class="projek-img-wrapper">
+        <img src="2.png" alt="Website Portofolio">
+      </div>
+      <div class="projek-body">
+        <h3 class="projek-card-title">Website Portofolio</h3>
+        <p class="projek-desc">Website pribadi responsif menggunakan teknologi web modern.</p>
+        <div class="skill-tags">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="projek-card">
+      <div class="projek-img-wrapper">
+        <img src="3.png" alt="Website Layout">
+        <div class="img-overlay">
+          <h3>Amazing Title Layout</h3>
+        </div>
+      </div>
+      <div class="projek-body">
+        <h3 class="projek-card-title">CSS Layout System</h3>
+        <p class="projek-desc">Tata letak/Layout CSS bertujuan untuk
+        menyatukan pola tata letak umum, hal-hal yang mungkin
+        perlu kita terapkan di situs kita. Selain menyediakan kode
+        yang dapat digunakan sebagai titik awal dalam proyek
+        Pemrograman Web 1 222
+        kita, materi ini menyoroti berbagai cara penggunaan
+        spesifikasi tata letak dan pilihan yang dapat kita buat
+        sebagai pengembang nantinya..</p>
+        <div class="skill-tags">
+          <span>HTML</span>
+          <span>CSS</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="projek-card">
+      <div class="projek-img-wrapper">
+        <img src="4.png" alt="Function JavaScript">
+      </div>
+      <div class="projek-body">
+        <h3 class="projek-card-title">JavaScript Function</h3>
+        <p class="projek-desc">Function pada JavaScript digunakan untuk
+        melakukan operasi yang menghasilkan suatu nilai untuk
+        di kembalikan ke program pemanggil. Kita dapat
+        memanggil fungsi JavaScript berkali-kali untuk
+        menggunakan kembali kode tersebut.</p>
+        <div class="skill-tags">
+          <span>HTML</span>
+          <span>JavaScript</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="media" class="scroll-animate">
+  <h2>Media</h2>
+  <strong>
+    Beberapa video dokumentasi dan pembelajaran yang saya bagikan melalui YouTube.
+  </strong>
+
+  <div class="video-container">
+  <iframe 
+    src="https://www.youtube.com/embed/hMDJyb7VkYw?si=BREU9lWG3TtftM9Q"
+    title="YouTube video 1"
+    allowfullscreen>
+  </iframe>
+
+  <iframe 
+    src="https://www.youtube.com/embed/SDROba_M42g?si=5aRT8lEPz3aVp-Pm"
+    title="YouTube video 2"
+    allowfullscreen>
+  </iframe>
+
+  <iframe 
+    src="https://www.youtube.com/embed/jiUxHm9l1KY?si=85juWEdMHUtk8C38"
+    title="YouTube video 3"
+    allowfullscreen>
+  </iframe>
+
+  <iframe 
+    src="https://www.youtube.com/embed/xYBclb-sYQ4?si=woSyg59fPACZoH40"
+    title="YouTube video 4"
+    allowfullscreen>
+  </iframe>
+
+  <iframe 
+    src="https://www.youtube.com/embed/8FhmFuGLhaQ?si=CgxFxqtfY1srZDfY"
+    title="YouTube video 5"
+    allowfullscreen>
+  </iframe>
+
+  <iframe 
+    src="https://www.youtube.com/embed/S4igMZFCvh8?si=5aYLfAeCb_CVqxaW"
+    title="YouTube video 6"
+    allowfullscreen>
+  </iframe>
+</div>
+</section>
+
+<section id="informasi" class="scroll-animate">
+  <h2>Informasi</h2>
+  <p class="info-caption">
+    Halaman ini berisi pertanyaan umum seputar profil, keahlian, dan aktivitas saya.
+  </p>
+
+  <div class="faq-container">
+    <div class="faq-item">
+      <h3>Apa latar belakang Anda?</h3>
+      <p>Saya adalah mahasiswa yang tertarik pada pengembangan website dan UI/UX design.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>Apa keahlian utama Anda?</h3>
+      <p>Saya menguasai dasar HTML, CSS, JavaScript, dan terus mengembangkan skill web development.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>Apakah Anda menerima project?</h3>
+      <p>Saat ini saya terbuka untuk project kecil, tugas kuliah, dan kolaborasi pembelajaran.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>Bagaimana cara menghubungi Anda?</h3>
+      <p>Anda dapat menghubungi saya melalui menu Kontak yang tersedia di website ini.</p>
+    </div>
+  </div>
+</section>
+
+
+<section id="kontak">
+  <h2>Kontak</h2>
+  <form id="contactForm">
+    <input type="text" placeholder="Nama" required>
+    <input type="email" placeholder="Email" required>
+    <textarea placeholder="Pesan" required></textarea>
+    <button type="submit">Kirim</button>
+  </form>
+</section>
+
+<footer>
+  <p>&copy; 2025 Rananto Aji Pradana</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
